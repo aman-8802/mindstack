@@ -1,0 +1,147 @@
+body{
+  margin:0;
+  font-family:'Segoe UI',sans-serif;
+  background:radial-gradient(circle at top,#1b2b34,#0f2027);
+  color:white;
+  text-align:center;
+}
+
+.landing{
+  padding:60px 20px;
+}
+
+.logo{
+  width:160px;
+  max-width:80%;
+  margin-bottom:15px;
+}
+
+.app-title{
+  font-size:42px;
+  font-weight:bold;
+  color:#facc15;
+  text-shadow:0 0 20px rgba(250,204,21,0.6);
+}
+
+.tagline{
+  opacity:.8;
+  margin-top:10px;
+  font-size:18px;
+}
+
+.play-btn{
+  margin-top:25px;
+  padding:12px 30px;
+  border:none;
+  border-radius:30px;
+  background:#22c55e;
+  font-size:18px;
+  font-weight:bold;
+  cursor:pointer;
+}
+
+.game-section{
+  display:none;
+  padding:20px;
+}
+
+.controls{
+  margin:15px 0;
+}
+
+input{
+  width:60px;
+  padding:6px;
+  border-radius:5px;
+  border:none;
+  text-align:center;
+}
+
+button{
+  padding:8px 14px;
+  border-radius:6px;
+  border:none;
+  margin:5px;
+  cursor:pointer;
+  font-weight:bold;
+}
+
+.stats{
+  margin:10px 0;
+}
+
+.game{
+  display:flex;
+  justify-content:center;
+  align-items:flex-end;
+  flex-wrap:wrap;
+  gap:30px;
+  margin-top:30px;
+}
+
+.tower{
+  width:120px;
+  height:250px;
+  position:relative;
+  display:flex;
+  flex-direction:column-reverse;
+  align-items:center;
+  cursor:pointer;
+}
+
+.rod{
+  position:absolute;
+  bottom:0;
+  width:12px;
+  height:100%;
+  background:linear-gradient(to right,#5c3a1e,#9b6b3d,#5c3a1e);
+  border-radius:8px;
+  z-index:1;
+}
+
+.base{
+  position:absolute;
+  bottom:-15px;
+  width:140px;
+  height:20px;
+  background:linear-gradient(to right,#4a2d15,#8a5a2b,#4a2d15);
+  border-radius:14px;
+  box-shadow:0 10px 25px rgba(0,0,0,0.6);
+}
+
+.disk{
+  height:22px;
+  margin:4px 0;
+  border-radius:12px;
+  z-index:2;
+  box-shadow:0 6px 12px rgba(0,0,0,0.6),
+             inset 0 -3px 5px rgba(0,0,0,0.4);
+}
+
+.selected{
+  box-shadow:0 0 15px #facc15;
+}
+
+#message{
+  margin-top:20px;
+  font-size:18px;
+  color:#22c55e;
+}
+
+/* CONFETTI */
+#confettiCanvas{
+  position:fixed;
+  top:0;
+  left:0;
+  width:100%;
+  height:100%;
+  pointer-events:none;
+  z-index:5000;
+}
+
+/* RESPONSIVE */
+@media(max-width:600px){
+  .app-title{font-size:32px;}
+  .tower{width:90px;height:200px;}
+  .base{width:110px;}
+}

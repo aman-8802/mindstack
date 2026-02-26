@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MindStack</title>
+
+<link rel="stylesheet" href="style.css">
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#0f2027">
+</head>
+
+<body>
+
+<!-- ===== LANDING PAGE ===== -->
+<section class="landing" id="landing">
+  <img src="mindstack-logo.png" class="logo" alt="MindStack Logo">
+  <div class="app-title">MindStack</div>
+  <div class="tagline">Train Your Brain. Master the Stack.</div>
+  <button class="play-btn" onclick="startApp()">Play Now</button>
+</section>
+
+<!-- ===== GAME SECTION ===== -->
+<section class="game-section" id="gameSection">
+  <h2>MindStack</h2>
+
+  <div class="controls">
+    Disks:
+    <input type="number" id="diskInput" min="3" max="10" value="4">
+    <button onclick="startGame()">Restart</button>
+  </div>
+
+  <div class="stats">
+    Moves: <span id="moves">0</span> |
+    Time: <span id="time">0</span>s |
+    ⭐ Best Score: <span id="bestScore">--</span>
+  </div>
+
+  <div class="game">
+    <div class="tower" id="tower1"><div class="rod"></div><div class="base"></div></div>
+    <div class="tower" id="tower2"><div class="rod"></div><div class="base"></div></div>
+    <div class="tower" id="tower3"><div class="rod"></div><div class="base"></div></div>
+  </div>
+
+  <div id="message"></div>
+</section>
+
+<canvas id="confettiCanvas"></canvas>
+
+<script src="script.js"></script>
+</body>
+</html>
